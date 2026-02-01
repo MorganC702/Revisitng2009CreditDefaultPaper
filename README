@@ -6,7 +6,7 @@ This project re-implements the methodology from the seminal
 of Credit Card Clients dataset.
 
 The aim of this project is to reproduce the baseline results 
-from the original study and Enhance the analysis with modern 
+from the original study and enhance the analysis with modern 
 machine learning techniques. Beyond reproducing the study, 
 this project includes some exploratory data analysis (EDA), 
 data cleaning, and feature engineering. 
